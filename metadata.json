@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Smartmao - 智能灵感笔记",
+  "description": "一款极简的AI驱动笔记应用。支持Markdown记录，利用Gemini AI自动生成标签、润色文案及总结内容，让记录更轻松。",
+  "requestFramePermissions": []
+}
